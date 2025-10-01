@@ -1,10 +1,11 @@
 <h1>Sorry, you lose!</h1>
 
 <div class="alert alert-danger">
-   The word was:
-   <span class="strong"><%= @game.word %></span>
+  The word was <span class="strong"><%= @game.word %></span>.
 </div>
 
-<%= erb :new %>
-
-
+<form method="post" action="/create">
+  <div class="form-row py-3 border-top">
+    <input type="submit" value="New Game" class="btn btn-primary form-control"/>
+  </div>
+</form>
